@@ -1,0 +1,474 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.wrapper{
+    max-width: 1440px;
+    width: 100%;
+    margin: 0 auto;
+}
+.container{
+    max-width: 1312px;
+    width: 100%;
+    margin: 0 auto;
+}
+.header{
+    font-family: "Roboto", sans-serif;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+}
+.logo{
+    gap: 50px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.menu{
+    display: flex;
+    gap: 50px;
+
+}
+a{
+    text-decoration: none;
+    color: black;
+}
+.logo span{
+    color: rgb(56, 56, 206);
+}
+
+.header_btn{
+    display: flex;
+    gap: 10px;
+    border: none;
+    
+}
+.header_btn_2{
+    border-radius:10px ;
+     padding: 15px 25px;
+    border: none;
+    font-size: 14px;
+    font-weight: 500;
+    background-color: rgb(255, 255, 255);
+    color: white;
+    
+    
+}
+.header_btn_1{
+    border-radius:10px ;
+    padding: 10px 5px;
+    border: none;
+    background-color: white;
+     font-size: 14px;
+    font-weight: 500;
+}
+.section_1{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.title_section h1{
+    font-family: "Roboto", sans-serif;
+    font-weight: 700;
+    font-size: 54px;
+
+
+}
+.title_section p{
+    font-family: "Roboto", sans-serif;
+    color: #696969;
+    font-weight: 400;
+    font-size: 14px;
+    margin: 25px 0;
+
+}
+.title_section button{
+     font-family: "Roboto", sans-serif;
+    font-weight: 500;
+    font-size: 16px;
+    border:none ;
+    border-radius: 10px;
+    background-color: #4D77FF;
+    color: white;
+    padding: 20px 30px;
+
+}
+.title_text{
+    text-align: center;
+}
+.title_text p{
+     font-family: "Roboto", sans-serif;
+    font-weight: 700;
+    font-size: 14px;
+    color:#4D77FF;
+}
+.title_text h3{
+     font-family: "Roboto", sans-serif;
+    color: #121212;
+    font-size: 32px;
+    margin: 25px 0;
+
+}
+.card_1{
+    position: relative;
+   padding: 25px 25px;
+    font-family: "Roboto", sans-serif;
+    width: 287px;
+    height: 229px;
+    box-shadow: 0px 15px 15px black;
+    border-radius:0 0 10px 10px ;
+}
+.card_1 h2{
+    font-size: 14px;
+    font-weight: 700;
+    color: #121212;
+    margin: 33px 0;
+}
+.card_1 p{
+    font-weight: 400;
+    font-size: 12px;
+    color: #696969;
+}
+.width{
+    position: absolute;
+    top: -1px;
+    left: -2px;
+}
+.card_box{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.section_2{
+     font-family: "Roboto", sans-serif;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.title-text{
+    display: flex;
+    flex-direction: column;
+}
+.title-text h3{
+    color: #4D77FF;
+    font-size: 14px;
+    font-weight: 700;
+}
+.title-text h1{
+    color: #121212;
+    font-size: 32px;
+    font-weight: 700;
+    margin: 25px 0;
+}
+.title-text p{
+    color: #696969;
+    font-weight: 400;
+    font-size: 14px;
+    margin: 25px 0;
+}
+.icon_title_1{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.icon_title_2{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin: 25px 0;
+}
+.title-text button{
+    color: #121212;
+    font-size: 16px;
+    font-weight: 500;
+    width: 180px;
+    padding: 20px 25px;
+    background-color: #4D77FF;
+    border-radius: 15px;
+    border: none;
+    color: white;
+}
+.title-card_box{
+    border-radius: 15px;
+    box-shadow: 0 15px 25px black;
+    position: absolute;
+    left: -107px ;
+    top: 46px;
+    padding: 15px 15px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    width: 202px;
+    height: 256px;
+
+}
+.box_1{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+.box_2{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+.title-card_img{
+    position: relative;
+}
+.title-card_box h3{
+    font-weight: 700;
+    font-size: 14px;
+}
+.title-card_box p{
+    font-weight: 400;
+    font-size: 12px;
+    color: #696969;
+}
+.card_text{
+    margin-left: 17px;
+}
+.title-card_box button{
+    width: 142px;
+    margin-left: 15px;
+    background-color: #EDF1FF;
+    color: #4D77FF;
+    border-radius: 15px;
+    border: none;
+    padding: 10px 20px;
+
+}
+.block_img{
+    margin: 100px 0;
+      font-family: "Roboto", sans-serif;
+    display: flex;
+    
+    align-items: center;
+}
+.icon_text_1{
+    font-weight: 600;
+    font-size: 14px;
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+.icon_text_2{
+    font-weight: 600;
+    font-size: 14px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.group_text{
+    margin-left: 110px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 20px;
+    
+}
+.group_text span{
+    font-weight: 700;
+    font-size: 14px;
+    color: #4D77FF;
+}
+.group_text h1{
+    font-weight: 700;
+    font-size: 32px;
+    color: #121212;
+}
+.group_text p{
+    font-weight: 400;
+    font-size: 14px;
+    color: #696969;
+}
+.group_text button{
+     width: 235px;
+    background-color: #4D77FF;
+    color: white;
+    border-radius: 15px;
+    border: none;
+    padding: 20px 30px;
+    font-weight: 500;
+    font-size: 16px;
+}
+.align_center{
+     font-family: "Roboto", sans-serif;
+     display: flex;
+     flex-direction: column;
+     justify-content: center;
+     align-items: center;
+
+}
+.align_card_1{
+    box-shadow: 0px 15px 15px black;
+    position: relative;
+    width: 287px;
+    height: 193px;
+     padding: 50px 25px;
+    text-align: center;
+    border-radius: 0 0 10px 10px;
+
+}
+.align_text{
+    margin: 50px 0;
+    text-align: center;
+}
+.align_width{
+    position: absolute;
+    top: -2px;
+    left: -2px;
+}
+.align_text span{
+    color: #4D77FF;
+    font-weight: 700;
+    font-size: 14px;;
+
+}
+.align_text h1{
+    color: #121212;
+    font-weight: 700;
+    font-size: 32px;
+     margin: 20px 0;
+
+}
+
+.align_card_1 h1{
+    font-weight: 700;
+    font-size: 32px;
+    color: #121212;
+}
+.align_card_1 h2{
+    font-weight: 700;
+    font-size: 28px;
+    color: #121212;
+    margin: 20px 0;
+}
+.align_card_1 p{
+    font-weight: 700;
+    font-size: 12px;
+    color: #696969;
+}
+.align_card{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 100px;
+}
+.feadback{
+    font-family: "Roboto", sans-serif;
+    display: flex;
+    flex-direction: column;
+
+}
+.feadback_title_img{
+    margin-top: 150px;
+    display: flex;
+    justify-content: space-evenly;
+}
+.feadback_title{
+    text-align: center;
+    margin-top: 150px;
+
+}
+.feadback_title h1{
+    text-align: center;
+    font-weight: 700;
+    font-size: 32px;
+    color: #121212;
+    
+}
+.feadback_title p{
+    font-weight: 400;
+    font-size: 14px;
+    color: #696969;
+    margin: 20px 0;
+}
+.feadback_text p{
+    margin-top: -95px;
+    font-weight: 400;
+    font-size: 25px;
+    color: #121212;
+
+}
+.feadback_text{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+   
+}
+
+.feadback_text_2 h5{
+   font-size: 20px;
+   color: #121212;
+}
+.feadback_text_2 p{
+   font-size: 20px;
+   color:#696969 ;
+   margin: 10px 0;
+   
+}
+.feadback_img{
+    width: 420px;
+    height: 360px;
+    border: 2px solid#4D77FF;
+    position: relative;
+}
+.img_block{
+    position: absolute;
+    left: -54px;
+    top: -64px;
+}
+.footer{
+    margin-top: 250px;
+    font-family: "Roboto", sans-serif;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.footer_start h1{
+    font-weight: 700;
+    font-size: 24px;
+    
+}
+.footer_start span{
+    color: #4D77FF;   
+}
+.footer_start p{
+    margin: 20px 0;
+    color: #121212;
+    font-weight: 400;
+    font-size:14px;
+}
+.Overview h1{
+    margin-top: 25px;
+    font-size: 20px;
+   
+}
+.Overview_a{
+    font-size: 14px;
+    margin: 25px 0;
+    display: flex;
+    flex-direction:column ;
+    gap: 10px;
+}
+.footer_end{
+    display: flex;
+    justify-content: space-between;
+    gap: 100px;
+
+}
+.icon_ins{
+    display: flex;
+    gap: 10px;
+    margin: 25px 0;
+    
+}
+.log_icons h1{
+    font-size: 20px;
+}
+.log_icons{
+    margin-top: 23px;
+}
+
